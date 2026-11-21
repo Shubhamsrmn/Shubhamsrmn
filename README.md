@@ -9,6 +9,6 @@ Full-stack & mobile engineer in Pune, India. I turn ideas into apps that feel ea
 
 **Stack:** TypeScript · React · Next.js · React Native · Expo · Node.js · PostgreSQL · DynamoDB · Redis · AWS
 
-🌐 [shubhamsrmn.online](https://shubhamsrmn.online) · 💼 [LinkedIn](https://www.linkedin.com/in/shubham-nanaware-4b0b23211/)
+🌐 [shubhamsrmn.com](https://shubhamsrmn.com) · 💼 [LinkedIn](https://www.linkedin.com/in/shubham-nanaware-4b0b23211/)
 
 <sub>Most of my production work lives in private client repositories; the pinned repos below are personal projects.</sub>
