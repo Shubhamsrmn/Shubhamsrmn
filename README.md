@@ -10,6 +10,6 @@ Full-stack, frontend & mobile engineer in Pune, India. I turn ideas into fast, a
 
 **Stack:** TypeScript · React · Next.js · React Native · Expo · Tailwind CSS · Redux Toolkit · TanStack Query · Node.js · PostgreSQL · DynamoDB · Redis · AWS · Docker · Jenkins
 
-🌐 [shubhamsrmn.com](https://shubhamsrmn.com) · 📄 [Resume](https://shubhamsrmn.com/Shubham_Nanaware_Resume.pdf) · 💼 [LinkedIn](https://www.linkedin.com/in/shubham-nanaware-4b0b23211/)
+🌐 [shubhamsrmn.com](https://shubhamsrmn.com) · 📄 [Resume](https://shubhamsrmn.com/Shubham_Nanaware_Resume.pdf) · 💼 [LinkedIn](https://www.linkedin.com/in/shubham-nanaware-4b0b23211/) · 🧩 [LeetCode](https://leetcode.com/u/shubhamsrmn) · ✍️ [Medium](https://medium.com/@shubhamsrmn)
 
 <sub>Most of my production work lives in private client repositories; the pinned repos below are personal projects.</sub>
